@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Markets Everywhere",
+  "description": "Comprehensive financial market explorer featuring global indices, stocks, crypto, futures, forex, bonds, ETFs, and economic indicators with real-time charts and metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
